@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="272" viewBox="0 0 1120 272">
+  <title>justrovshan — Robotics and digital electronics</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".35">
+      <stop stop-color="#08131f"/><stop offset="1" stop-color="#103344"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#a0dee6" opacity=".18"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="white"/>
+    </linearGradient>
+    <mask id="right"><rect width="100%" height="100%" fill="url(#fade)"/></mask>
+  </defs>
+  <rect width="1120" height="272" rx="20" fill="url(#bg)"/>
+  <rect width="1120" height="272" rx="20" fill="url(#grid)" mask="url(#right)"/>
+  <g font-family="Verdana, sans-serif">
+    <path fill="none" stroke="#52efbd" stroke-width="4" d="M54 64h12V46h19v18h12"/>
+    <text x="116" y="62" font-size="17" letter-spacing="4" fill="#79e6cc">HARDWARE LAB</text>
+    <text x="48" y="158" font-weight="700" font-size="84" letter-spacing="-4" fill="#f2f8ff">justrovshan<tspan fill="#50efbe">.</tspan></text>
+    <text x="54" y="217" font-size="26" fill="#b9d3df">Robotics &amp; digital electronics</text>
+  </g>
+  <g font-family="monospace" font-size="17" letter-spacing="1">
+    <text x="657" y="57" fill="#62e8c0">PWM  /  1 kHz</text>
+    <text x="1055" y="57" text-anchor="end" fill="#c5d9e6">60% DUTY</text>
+    <path d="M657 180V90H737V180H790V90H870V180H923V90H1003V180H1056" fill="none" stroke="#50efbe" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M637 126H1076" stroke="#ffc679" stroke-width="2" stroke-dasharray="7 6"/>
+    <circle cx="657" cy="126" r="5" fill="#ffc679"/>
+    <text x="657" y="226" fill="#ffc679">7.2 V AVG</text>
+    <text x="1055" y="226" text-anchor="end" fill="#c5d9e6">0 – 12 V</text>
+  </g>
+</svg>
